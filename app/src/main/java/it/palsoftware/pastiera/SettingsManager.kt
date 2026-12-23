@@ -4833,7 +4833,8 @@ object SettingsManager {
         }
     }
 
-    fun physicalKeyboardCurrencySymbols(): List<String> = listOf("€", "$", "£", "¥", "₹", "₽", "₿", "¤")
+    // "Ӿ" is the Nano (XNO) sign, U+04FE.
+    fun physicalKeyboardCurrencySymbols(): List<String> = listOf("€", "$", "£", "¥", "₹", "₽", "₿", "Ӿ", "¤")
 
     private fun isLayoutAvailable(context: Context, layoutName: String): Boolean {
         if (it.palsoftware.pastiera.data.layout.LayoutFileStore.layoutExists(context, layoutName)) {
